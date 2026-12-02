@@ -1,6 +1,6 @@
 {
   "schema": "pf-system-status/v1",
-  "generated_at": "2026-12-02T22:30:01Z",
+  "generated_at": "2026-12-02T22:45:02Z",
   "overall_health": "HALT",
   "summary": "Signal integrity issue detected in: granger_pipeline. This is a safe halt \u2014 the system is correctly preventing reliance on potentially unreliable signals. This does NOT mean the infrastructure is broken. It means current market conditions or data quality do not meet the thresholds required for confident signal generation. Check component messages for details.",
   "components": {
@@ -10,7 +10,7 @@
       "details": {
         "regime": "SYSTEMIC",
         "regime_label": "Systemic Risk-Off",
-        "confidence": 63,
+        "confidence": 62,
         "is_alert": true,
         "regime_implication": "SYSTEMIC regime is active. All signal types are suppressed by the regime filter. This is expected behavior during broad market stress \u2014 the system is correctly blocking trades that historically lose money in this environment.",
         "actionable_signals": 0,
@@ -25,10 +25,10 @@
         "signal_types": {
           "SEMI_LEADS": {
             "label": "Semi Leads",
-            "score": 72,
-            "all_time_score": 72,
-            "current_rolling": 36,
-            "drop_pct": 50,
+            "score": 74,
+            "all_time_score": 74,
+            "current_rolling": 41,
+            "drop_pct": 44.6,
             "is_decaying": true,
             "freshness": "Stale"
           },
@@ -67,11 +67,11 @@
       "message": "Circuit breaker is operational. API is responding, data is fresh, and no errors have been recorded.",
       "details": {
         "api_status": "ok",
-        "uptime_seconds": 2884135,
+        "uptime_seconds": 2885036,
         "data_age_seconds": 485,
         "is_stale": false,
         "last_error": null,
-        "refresh_count": 3205,
+        "refresh_count": 3206,
         "schema_version": "1.1.0"
       }
     }
