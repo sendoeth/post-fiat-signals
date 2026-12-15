@@ -366947,11 +366947,25 @@
       "note": "signal integrity compromised",
       "producer_id": "post-fiat-signals",
       "horizon_hours": 336
+    },
+    {
+      "schema": "1.0.0",
+      "cycle_key": "2026-12-15T11:30:00Z",
+      "timestamp": "2026-12-15T11:31:01Z",
+      "decision": "NO_TRADE",
+      "regime": "SYSTEMIC",
+      "regime_confidence": 40,
+      "watchdog_verdict": "STOP",
+      "signal_fidelity": "STOP",
+      "regime_confidence_verdict": "DEGRADED",
+      "note": "signal integrity compromised",
+      "producer_id": "post-fiat-signals",
+      "horizon_hours": 336
     }
   ],
   "summary": {
-    "total_entries": 26209,
-    "no_trade_count": 26209,
+    "total_entries": 26210,
+    "no_trade_count": 26210,
     "execute_count": 0,
     "evaluated_count": 0,
     "pending_count": 0,
@@ -366959,12 +366973,12 @@
     "misses": 0,
     "hit_rate": null,
     "avg_return": null,
-    "no_trade_streak": 26209,
+    "no_trade_streak": 26210,
     "regime_distribution": {
-      "SYSTEMIC": 24059,
+      "SYSTEMIC": 24060,
       "UNKNOWN": 54,
       "EARNINGS": 2096
     }
   },
-  "last_updated": "2026-12-15T11:16:02Z"
+  "last_updated": "2026-12-15T11:31:01Z"
 }
