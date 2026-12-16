@@ -1,21 +1,21 @@
 {
   "schema": "pf-system-status/v1",
-  "generated_at": "2026-12-16T22:30:01Z",
+  "generated_at": "2026-12-16T22:45:01Z",
   "overall_health": "HALT",
   "summary": "Signal integrity issue detected in: granger_pipeline. This is a safe halt \u2014 the system is correctly preventing reliance on potentially unreliable signals. This does NOT mean the infrastructure is broken. It means current market conditions or data quality do not meet the thresholds required for confident signal generation. Check component messages for details.",
   "components": {
     "regime_engine": {
       "state": "DEGRADED",
-      "message": "Regime classifier confidence is 47%, below the 50% threshold. Classification may be unreliable. Regime alert is active, indicating the market regime may be shifting. Signal classifications should be treated with extra caution.",
+      "message": "Regime classifier confidence is 49%, below the 50% threshold. Classification may be unreliable. Regime alert is active, indicating the market regime may be shifting. Signal classifications should be treated with extra caution.",
       "details": {
         "regime": "DIVERGENCE",
         "regime_label": "Divergence / Decouple",
-        "confidence": 47,
+        "confidence": 49,
         "is_alert": true,
         "regime_implication": "DIVERGENCE regime is active. Signal reliability varies by type \u2014 check the filtered signals endpoint for per-signal classifications.",
         "actionable_signals": 0,
         "suppressed_signals": 0,
-        "total_signals": 15
+        "total_signals": 12
       }
     },
     "granger_pipeline": {
@@ -25,10 +25,10 @@
         "signal_types": {
           "SEMI_LEADS": {
             "label": "Semi Leads",
-            "score": 73,
-            "all_time_score": 73,
-            "current_rolling": 43,
-            "drop_pct": 41.1,
+            "score": 74,
+            "all_time_score": 74,
+            "current_rolling": 42,
+            "drop_pct": 43.2,
             "is_decaying": true,
             "freshness": "Stale"
           },
@@ -45,8 +45,8 @@
             "label": "Full Decouple",
             "score": 80,
             "all_time_score": 80,
-            "current_rolling": 41,
-            "drop_pct": 48.8,
+            "current_rolling": 38,
+            "drop_pct": 52.5,
             "is_decaying": true,
             "freshness": "Stale"
           }
@@ -66,11 +66,11 @@
       "message": "Circuit breaker is operational. API is responding, data is fresh, and no errors have been recorded.",
       "details": {
         "api_status": "ok",
-        "uptime_seconds": 4093735,
+        "uptime_seconds": 4094635,
         "data_age_seconds": 470,
         "is_stale": false,
         "last_error": null,
-        "refresh_count": 4549,
+        "refresh_count": 4550,
         "schema_version": "1.1.0"
       }
     }
